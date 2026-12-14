@@ -1,0 +1,351 @@
+open chrome | open | chrome | null
+launch spotify | open | spotify | null
+can you open notepad please | open | notepad | null
+pull up task manager | open | task manager | null
+fire up vscode | open | vscode | null
+open C:\Users\Admin\Documents | open | Documents | null
+opn calculator | open | calculator | null
+start excel | open | excel | null
+open file explorer | open | file explorer | null
+bring up settings | open | settings | null
+open downloads folder | open | Downloads | null
+open report_final.docx | open | report_final.docx | null
+run cmd | open | cmd | null
+open powershell | open | powershell | null
+spin up discord | open | discord | null
+open paint | open | paint | null
+launch edge | open | edge | null
+open the control panel | open | control panel | null
+fire up steam | open | steam | null
+open D:\Projects\budget.xlsx | open | D:\Projects\budget.xlsx | null
+could you please open outlook | open | outlook | null
+open snipping tool | open | snipping tool | null
+opne teams | open | teams | null
+open firefox | open | firefox | null
+open my pictures folder | open | Pictures | null
+start zoom | open | zoom | null
+open device manager | open | device manager | null
+pop open the terminal | open | windows terminal | null
+open slack | open | slack | null
+launch vlc | open | vlc | null
+open resume.pdf | open | resume.pdf | null
+open whatsapp | open | whatsapp | null
+open registry editor | open | registry editor | null
+open obs studio | open | obs studio | null
+open the recycle bin | open | recycle bin | null
+close chrome | close | chrome | null
+nuke spotify | close | spotify | null
+kill notepad | close | notepad | null
+shut discord down | close | discord | null
+please close excel | close | excel | null
+close this window | close | active window | null
+exit vscode | close | vscode | null
+clsoe steam | close | steam | null
+quit teams | close | teams | null
+end task on firefox | close | firefox | null
+close all chrome tabs | close | chrome tabs | null
+kill task manager | close | task manager | null
+close file explorer | close | file explorer | null
+get rid of zoom | close | zoom | null
+close the calculator | close | calculator | null
+alt f4 this | close | active window | null
+close outlook | close | outlook | null
+terminate slack | close | slack | null
+close cmd | close | cmd | null
+close the settings window | close | settings | null
+x out of paint | close | paint | null
+close powershell | close | powershell | null
+could you close edge | close | edge | null
+close vlc | close | vlc | null
+kill word | close | word | null
+close whatsapp | close | whatsapp | null
+shut obs | close | obs studio | null
+close snipping tool | close | snipping tool | null
+close report_final.docx | close | report_final.docx | null
+force quit onenote | close | onenote | null
+close the control panel | close | control panel | null
+close all my explorer windows | close | file explorer | null
+close photoshop | close | photoshop | null
+close teamviewer pls | close | teamviewer | null
+close minecraft launcher | close | minecraft launcher | null
+ctrl c | copy | null | null
+press ctrl+c | copy | null | null
+copy this | copy | null | null
+copy selected text | copy | null | null
+hit control c | copy | null | null
+copy that | none | null | null
+ctrl+c pls | copy | null | null
+copy what's highlighted | copy | null | null
+cpy this | copy | null | null
+copy the selection | copy | null | null
+copy it to clipboard | copy | null | null
+do a ctrl c | copy | null | null
+copy selected files | copy | null | null
+ctrl-c | copy | null | null
+copy highlighted text | copy | null | null
+copy "hello world" to clipboard | copy | hello world | null
+put my email john.doe@gmail.com on the clipboard | copy | john.doe@gmail.com | null
+copy 192.168.1.1 to clipboard | copy | 192.168.1.1 | null
+add "meeting at 5pm" to my clipboard | copy | meeting at 5pm | null
+copy the text "TODO: fix bug" | copy | TODO: fix bug | null
+clipboard this: https://github.com/openai | copy | https://github.com/openai | null
+copy my phone number 9876543210 to the clipboard | copy | 9876543210 | null
+save "Temp#4821" to clipboard | copy | Temp#4821 | null
+copy this url https://youtube.com/watch?v=abc123 | copy | https://youtube.com/watch?v=abc123 | null
+yank "lorem ipsum" into clipboard | copy | lorem ipsum | null
+copy text: best regards, Sam | copy | best regards, Sam | null
+copy "C:\Windows\System32" to clipboard | copy | C:\Windows\System32 | null
+stick 42 in the clipboard | copy | 42 | null
+copy hello to clipboard | copy | hello | null
+copy "SELECT * FROM users;" to clipboard | copy | SELECT * FROM users; | null
+copy notes.txt to D:\Backup | copy | notes.txt | D:\Backup
+copy C:\Users\Admin\Desktop\report.docx to E:\USB | copy | Desktop\report.docx | E:\USB
+cp budget.xlsx to Documents | copy | budget.xlsx | Documents
+duplicate photo.jpg into Pictures\Vacation | copy | photo.jpg | Pictures\Vacation
+copy the folder Projects to D:\Archive | copy | Projects | D:\Archive
+copy resume.pdf to Desktop | copy | resume.pdf | Desktop
+make a copy of invoice.pdf in Downloads | copy | invoice.pdf | Downloads
+copy setup.exe to F:\ | copy | setup.exe | F:\
+copy song.mp3 to C:\Music | copy | song.mp3 | C:\Music
+copy C:\Logs\app.log to \\server\share | copy | C:\Logs\app.log | \\server\share
+backup taxes_2025.xlsx to OneDrive | copy | taxes_2025.xlsx | OneDrive
+copy cats.png to the pictures folder | copy | cats.png | Pictures
+pls copy slides.pptx to D:\Work | copy | slides.pptx | D:\Work
+copy all .jpg files from Downloads to Pictures | copy | Downloads\*.jpg | Pictures
+copy config.json to C:\App\settings | copy | config.json | C:\App\settings
+ctrl x | cut | null | null
+press ctrl+x | cut | null | null
+cut this | cut | null | null
+cut selected text | cut | null | null
+hit control x | cut | null | null
+cut that | cut | null | null
+ctrl+x pls | cut | null | null
+cut the selection | cut | null | null
+ct this | cut | null | null
+cut highlighted text | cut | null | null
+ctrl-x | cut | null | null
+do a ctrl x | cut | null | null
+cut selected files | cut | null | null
+cut what i highlighted | cut | null | null
+cut it | cut | null | null
+cut the line | cut | null | null
+cut selected text to clipboard | cut | null | null
+cut those files | cut | null | null
+ctrl x that | cut | null | null
+cut the highlighted bit | cut | null | null
+yeet notes.pdf to Desktop | cut | notes.pdf | Desktop
+move report.docx to D:\Archive | cut | report.docx | D:\Archive
+mv photo.jpg to Pictures | cut | photo.jpg | Pictures
+move the Projects folder to E:\Backup | cut | Projects | E:\Backup
+yeet old_logs.zip to D:\Archive | cut | old_logs.zip | D:\Archive
+move invoice.pdf from Downloads to Documents | cut | Downloads\invoice.pdf | Documents
+shift budget.xlsx to D:\Finance | cut | budget.xlsx | D:\Finance
+relocate song.mp3 to C:\Music | cut | song.mp3 | C:\Music
+send setup.exe to F:\ | cut | setup.exe | F:\
+move all pdfs from Desktop to Documents | cut | Desktop\*.pdf | Documents
+transfer video.mp4 to E:\Videos | cut | video.mp4 | E:\Videos
+throw screenshot.png into Pictures\Screens | cut | screenshot.png | Pictures\Screens
+move config.ini to C:\App | cut | config.ini | C:\App
+move resume_v2.docx to OneDrive | cut | resume_v2.docx | OneDrive
+drag taxes.xlsx to D:\Taxes | cut | taxes.xlsx | D:\Taxes
+move the folder Work to \\nas\share | cut | Work | \\nas\share
+relocate backup.zip to G:\ | cut | backup.zip | G:\
+move cat.gif to the desktop | cut | cat.gif | Desktop
+mv todo.txt to Documents | cut | todo.txt | Documents
+move C:\Temp\data.csv to D:\Data | cut | C:\Temp\data.csv | D:\Data
+yoink presentation.pptx to Desktop | cut | presentation.pptx | Desktop
+move readme.md to C:\Repos\app | cut | readme.md | C:\Repos\app
+move notes folder to D:\Notes | cut | notes | D:\Notes
+please move homework.docx to Documents\School | cut | homework.docx | Documents\School
+move installer.msi to C:\Installers | cut | installer.msi | C:\Installers
+ctrl v | paste | null | null
+press ctrl+v | paste | null | null
+paste | paste | null | null
+paste it | paste | null | null
+paste here | paste | null | null
+hit control v | paste | null | null
+ctrl+v pls | paste | null | null
+paste clipboard | paste | null | null
+paste that | paste | null | null
+do a ctrl v | paste | null | null
+ctrl-v | paste | null | null
+paste what i copied | paste | null | null
+paste the clipboard contents | paste | null | null
+pste | paste | null | null
+paste it in notepad | paste | null | notepad
+paste into this window | paste | null | null
+paste from clipboard | paste | null | null
+paste "hello world" | paste | hello world | null
+paste "Thanks, Sam" | paste | Thanks, Sam | null
+paste my email john.doe@gmail.com | paste | john.doe@gmail.com | null
+paste 192.168.1.1 here | paste | 192.168.1.1 | null
+paste "TODO: fix bug" into notepad | paste | TODO: fix bug | notepad
+paste the text "see you at 5" | paste | see you at 5 | null
+paste "Best regards" in outlook | paste | Best regards | outlook
+paste this url https://example.com | paste | https://example.com | null
+paste N/A into the cell | paste | N/A | null
+paste "lorem ipsum" into word | paste | lorem ipsum | word
+paste 42 | paste | 42 | null
+paste "SELECT * FROM users;" in vscode | paste | SELECT * FROM users; | vscode
+paste my address "221B Baker Street" | paste | 221B Baker Street | null
+paste "approved" | paste | approved | null
+paste "Dear Sir," into word | paste | Dear Sir, | word
+paste the string foo_bar | paste | foo_bar | null
+pasete "ok" in chrome | paste | ok | chrome
+paste "123-456" into the search box | paste | 123-456 | null
+my cousin lives close to the airport | none | null | null
+the door won't close properly | none | null | null
+that haircut was a cut above the rest | none | null | null
+im open to suggestions on dinner tonight | none | null | null
+copy cat behavior is so annoying | none | null | null
+i need to paste wallpaper in the bedroom this weekend | none | null | null
+the store is open until 9 | none | null | null
+you cut me off in the middle of my sentence | none | null | null
+don't copy my homework lol | none | null | null
+the open source community is amazing | none | null | null
+we're really close friends | none | null | null
+cut the cake please | none | null | null
+how does DNA copy itself | none | null | null
+i'm an open book honestly | none | null | null
+that was a close call on the highway today | none | null | null
+toothpaste is almost out, buy more | none | null | null
+she gave me a copy of her book | none | null | null
+cut to the chase, what happened | none | null | null
+the meeting is open to everyone | none | null | null
+my eyes are so tired i can barely keep them open | none | null | null
+that was too close for comfort | none | null | null
+the barber cut my hair too short | none | null | null
+i love open world games | none | null | null
+can you explain what a clipboard manager is | none | null | null
+why do people say copy that on the radio | none | null | null
+the deadline is close and im stressed | none | null | null
+open mic night was hilarious | none | null | null
+cut me some slack, it's monday | none | null | null
+i'll copy you in on the email later | none | null | null
+the museum has a copy of the mona lisa | none | null | null
+close your eyes and make a wish | none | null | null
+the cut-off for the scholarship is friday | none | null | null
+keep an open mind about it | none | null | null
+he copy pasted his essay from wikipedia and got caught | none | null | null
+the shop will close at 6 today | none | null | null
+open heart surgery sounds scary | none | null | null
+i cut my finger while cooking dinner | none | null | null
+what does ctrl c even stand for | none | null | null
+i can't open up to people easily | none | null | null
+my brother is a copycat, always pasting my ideas | none | null | null
+the cut scenes in that game are too long | none | null | null
+what's the weather like today | none | null | null
+hello | none | null | null
+thanks, that's all | none | null | null
+what time is it | none | null | null
+tell me a joke | none | null | null
+how are you doing | none | null | null
+what is 15 times 12 | none | null | null
+who won the cricket match | none | null | null
+good morning | none | null | null
+play some music | none | null | null
+set a timer for 10 minutes | none | null | null
+what's the capital of France | none | null | null
+remind me to buy milk | none | null | null
+lock my pc | none | null | null
+take a screenshot | none | null | null
+ugh i need to check budget.xlsx real quick, pull it up | open | budget.xlsx | null
+hey can you get chrome going for me, i gotta look something up | open | chrome | null
+my brain is fried, just fire up spotify so i can zone out | open | spotify | null
+okay time to do some actual work, launch vscode would you | open | vscode | null
+i think the answer is buried in my Downloads folder, can you open that up | open | Downloads | null
+so apparently i need to run something as admin, bring up powershell for me | open | powershell | null
+dude my meeting starts in like a minute, get zoom open | open | zoom | null
+i keep forgetting to jot stuff down, throw open notepad for me | open | notepad | null
+can you show me what's eating all my ram, open task manager or whatever | open | task manager | null
+need to tweak the display brightness, so open settings pls | open | settings | null
+ok so apparently sarah sent me a pdf, open resume_v3.pdf from Documents | open | Documents\resume_v3.pdf | null
+i wanna see my vacation pics again, crack open the Pictures folder | open | Pictures | null
+before i forget, pull up outlook so i can check if the invoice came through | open | outlook | null
+honestly i just wanna hop on discord and see whats going on, can you start it | open | discord | null
+let's get the calculator out, i have to split this bill four ways | open | calculator | null
+ugh spotify is freezing again, kill it | close | spotify | null
+ok im done with this, close chrome please before i lose my mind | close | chrome | null
+that zoom call is finally over, shut it down for me | close | zoom | null
+i dont need word anymore, can you just close it out | close | word | null
+my laptop is crawling, get rid of discord probably | close | discord | null
+yeah just close the file explorer window, i found what i needed | close | file explorer | null
+excel keeps hanging on me, force quit it already | close | excel | null
+i'm all finished with the terminal, you can close that now | close | windows terminal | null
+whoa too many tabs, nuke firefox and let me start fresh | close | firefox | null
+can you kill task manager, i got what i wanted from it | close | task manager | null
+this notepad window is just sitting there, close it up would you | close | notepad | null
+alright that's enough youtube for today, close edge | close | edge | null
+i'm heading out soon so shut down outlook for me | close | outlook | null
+ugh teams is being so laggy, just kill it | close | teams | null
+okay vlc did its job, close it please | close | vlc | null
+grab what i just highlighted, i wanna paste it somewhere in a sec | copy | null | null
+hey can you copy this paragraph for me, i'll need it in the email | copy | null | null
+duplicate budget.xlsx over to my Documents folder, i wanna keep a backup | copy | budget.xlsx | Documents
+copy the wifi password hunter2, i'm gonna need to send it to my roommate | copy | hunter2 | null
+just do a ctrl c on that thing i selected | copy | null | null
+could you make a copy of holiday_photo.jpg and stick it on the Desktop | copy | holiday_photo.jpg | Desktop
+i need that link saved for later, copy https://github.com/anthropics to the clipboard | copy | https://github.com/anthropics | null
+snag whatever's highlighted right now, my boss is gonna want it | copy | null | null
+put a copy of taxes_2026.pdf into the Downloads folder for me, thanks | copy | taxes_2026.pdf | Downloads
+okay copy that address, 42 Wallaby Way Sydney, so i can drop it in the form | copy | 42 Wallaby Way Sydney | null
+can u copy the whole Projects folder over to my USB drive E: before i leave | copy | Projects | E:\
+hit copy on the selected cells, i gotta move them to another sheet | copy | null | null
+back up notes.docx to OneDrive real quick, i'm paranoid about losing it | copy | notes.docx | OneDrive
+yo copy the text i just highlighted, the one about the quarterly numbers | copy | null | null
+i want a duplicate of the presentation.pptx sitting on the Desktop, can you do that | copy | presentation.pptx | Desktop
+ok take whatever i've got selected and cut it, i'm moving it to the other doc | cut | null | null
+yeet old_invoice.pdf out of Downloads and into Documents, it's cluttering everything | cut | Downloads\old_invoice.pdf | Documents
+can u do a ctrl x on this sentence, it doesn't belong here | cut | null | null
+move my vacation_pics folder over to D:\Backup, my Desktop is a disaster | cut | vacation_pics | D:\Backup
+slice out that highlighted paragraph, i wanna put it at the top instead | cut | null | null
+could you relocate resume.docx from Desktop to Documents\Jobs, i'm trying to get organized | cut | Desktop\resume.docx | Documents\Jobs
+take the selected files and cut em, i'm gonna drop them in a new folder | cut | null | null
+shift setup.exe off my Desktop and into the Downloads folder, ugh | cut | Desktop\setup.exe | Downloads
+i accidentally typed that in the wrong place, cut it so i can paste it elsewhere | cut | null | null
+send screenshot_final.png from Pictures over to the Desktop, i need it handy | cut | Pictures\screenshot_final.png | Desktop
+move that whole Archive folder to my external drive F:, it's taking up space | cut | Archive | F:\
+cut the highlighted bit, it's way too wordy | cut | null | null
+can you drag song_list.txt out of Documents and drop it in Music | cut | Documents\song_list.txt | Music
+rip the selected text out of here, i'll stick it in a different doc | cut | null | null
+transfer homework.docx from Downloads into Documents\School, my teacher's gonna kill me | cut | Downloads\homework.docx | Documents\School
+ok now drop in what i copied earlier | paste | null | null
+go ahead and paste that here, right where the cursor is | paste | null | null
+alright slap that clipboard stuff into this notepad window | paste | null | notepad
+hit ctrl v for me, i need the thing i copied | paste | null | null
+okay now type in "see you tomorrow, Sam" for me right here | paste | see you tomorrow, Sam | null
+can you shove my email john.doe@gmail.com into this form field | paste | john.doe@gmail.com | null
+just drop whatever i copied into the word doc, thanks | paste | null | word
+put "Thanks for your patience!" at the bottom of this email in outlook | paste | Thanks for your patience! | outlook
+i copied something a minute ago, can you paste it into this chrome tab | paste | null | chrome
+okay now paste "Q4 projections" in the cell i've got selected | paste | Q4 projections | null
+don't close discord, i'm still waiting on a message | none | null | null
+please do NOT open powershell, last time it messed everything up | none | null | null
+i'm about to nuke chrome if it freezes one more time | none | null | null
+how do i open powershell as an administrator anyway | none | null | null
+should i move this to Desktop or leave it in Downloads | none | null | null
+what's the keyboard shortcut to close a tab in chrome | none | null | null
+if spotify crashes again i'm gonna lose it | none | null | null
+nah leave excel open, i'm not done with it yet | none | null | null
+is it safe to copy files from my USB drive to Documents | none | null | null
+ugh word keeps autosaving and i hate it | none | null | null
+how can i tell if notepad is still running in the background | none | null | null
+don't paste anything yet, i still need to edit that paragraph | none | null | null
+what's the difference between cut and copy in file explorer | none | null | null
+i wish task manager would stop freezing every time i open it | none | null | null
+do not copy budget.xlsx, i want to keep the original untouched | none | null | null
+my zoom keeps crashing and honestly i'm ready to uninstall it | none | null | null
+would it be bad if i moved my Documents folder to D: | none | null | null
+why does vscode take so long to open on my laptop | none | null | null
+hold off on closing outlook, i got another email coming in | none | null | null
+if teams doesn't load in the next minute i'm just gonna force quit it | none | null | null
+how do i copy a file path in file explorer | none | null | null
+remind me later to move notes.pdf into the Archive folder | none | null | null
+steam is hogging all my bandwidth, ugh, what a nightmare | none | null | null
+hey don't cut that file yet, i haven't backed it up | none | null | null
+is there a way to stop edge from opening on startup | none | null | null
+what does ctrl+v actually do in windows | none | null | null
+i'd close firefox but i have like 40 tabs i can't lose | none | null | null
+should i cut the clipboard history feature or just leave it on | none | null | null
+last time i tried to paste into the command prompt it didn't work, why | none | null | null
+tbh i'm too lazy to open settings right now, maybe later | none | null | null
