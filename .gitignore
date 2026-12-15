@@ -1,1 +1,6 @@
 unsloth_compiled_cache
+Router/os_router_model/
+*.gguf
+*.safetensors
+venv/
+tts_venv/
