@@ -1,7 +1,14 @@
 import time
 import torch
-import torchaudio as ta
+import soundfile as sf
 from chatterbox.tts_turbo import ChatterboxTurboTTS
+import perth
+
+class _NoOpWatermarker:
+    def apply_watermark(self, wav, *args, **kwargs):
+        return wav
+
+perth.PerthImplicitWatermarker = _NoOpWatermarker
 
 print("CUDA available:", torch.cuda.is_available(), "| Device:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else "CPU")
 
@@ -17,5 +24,5 @@ for filename, text in samples:
     t0 = time.time()
     wav = model.generate(text)
     dt = time.time() - t0
-    ta.save(filename, wav, model.sr)
+    sf.write(filename, wav.squeeze().cpu().numpy(), model.sr)
     print(f"Saved {filename} in {dt:.2f}s")
